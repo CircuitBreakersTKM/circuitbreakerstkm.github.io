@@ -825,7 +825,7 @@ main > section > .section-index, .race-sticky > .section-index { width:100%; }
 .photo-grid-flip { grid-template-columns:1fr 2fr; }
 .photo-field img { object-position:50% 60%; }
 .photo-robot img { object-position:50% 45%; }
-.photo-carry img { object-position:50% 40%; }
+.photo-carry img { object-position:50% 20%; }
 .photo-camera-team img { object-position:50% 45%; }
 .photo-grid + .photo-grid { margin-top:1rem; }
 /* Two equal photos side by side, for frames that would lose their subject in the 2:1 rows. */
