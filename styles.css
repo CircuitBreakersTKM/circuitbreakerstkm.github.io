@@ -822,10 +822,15 @@ main > section > .section-index, .race-sticky > .section-index { width:100%; }
 .award-scope { margin:12px 0 0; color:var(--muted-light); font-size:.75rem; line-height:1.5; }
 .award-scope + p { margin:16px 0 0; line-height:1.7; text-wrap:pretty; }
 
-.photo-grid-flip { grid-template-columns:1fr 2fr; margin-top:1rem; }
+.photo-grid-flip { grid-template-columns:1fr 2fr; }
 .photo-field img { object-position:50% 60%; }
 .photo-robot img { object-position:50% 45%; }
-.photo-carry img { object-position:50% 55%; }
+.photo-carry img { object-position:50% 40%; }
+.photo-camera-team img { object-position:50% 45%; }
+.photo-grid + .photo-grid { margin-top:1rem; }
+/* Two equal photos side by side, for frames that would lose their subject in the 2:1 rows. */
+.photo-grid-even { grid-template-columns:1fr 1fr; }
+.photo-grid-even .scroll-media { aspect-ratio:4 / 3; }
 .photo-interview img { object-position:50% 30%; }
 .archive-back { max-width:var(--max); margin:32px auto 0; }
 /* A TV report that cannot be embedded (the broadcaster blocks framing): a poster that opens it at the source. */
@@ -984,7 +989,8 @@ html:has(.lightbox[open]) { overflow:hidden; }
 @media (max-width:620px) {
   .awards-grid { margin-top:32px; }
   .award { grid-template-columns:32px minmax(0,1fr); padding:24px 0; }
-  .photo-grid-flip { grid-template-columns:1fr; margin-top:1.5rem; }
+  .photo-grid-flip, .photo-grid-even { grid-template-columns:1fr; }
+  .photo-grid + .photo-grid { margin-top:1.5rem; }
   .link-row { flex-direction:column; align-items:flex-start; }
   .season-head { display:none; }
   .season-row { grid-template-columns:80px minmax(0,1fr); gap:8px 16px; }
