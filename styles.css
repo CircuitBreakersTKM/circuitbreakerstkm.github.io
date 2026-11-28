@@ -827,6 +827,8 @@ main > section > .section-index, .race-sticky > .section-index { width:100%; }
 .photo-robot img { object-position:50% 45%; }
 .photo-carry img { object-position:50% 20%; }
 .photo-camera-team img { object-position:50% 45%; }
+.photos-head a { color:#fff; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:.2em; transition:color .12s ease-out; }
+.photos-head a:hover { color:var(--red-on-dark); }
 .photo-grid + .photo-grid { margin-top:1rem; }
 /* Two equal photos side by side, for frames that would lose their subject in the 2:1 rows. */
 .photo-grid-even { grid-template-columns:1fr 1fr; }
