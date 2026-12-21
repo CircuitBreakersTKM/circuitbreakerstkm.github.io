@@ -11,6 +11,17 @@
       }
     },
     {
+      "name": "HENNLICH s.r.o. – odštěpný závod LIN-TECH",
+      "logo": "photos/sponsors/hennlich.svg",
+      "logoWidth": 160,
+      "description": "LIN-TECH navrhuje a dodává součásti pro průmyslové stroje a roboty. Lineární vedení a kuličkové šrouby zajišťují přesný pohyb, zatímco energetické řetězy chrání kabely a hadice při opakovaném ohýbání. V nabídce má také kolaborativní roboty a pneumatické prvky.",
+      "links": {
+        "Web LIN-TECH": "https://www.hennlich.cz/lin-tech/",
+        "Automatizace a robotika": "https://www.hennlich.cz/lin-tech/automatizace-robotizace-pneumatika/",
+        "Kontakt": "https://www.hennlich.cz/lin-tech/kontakty/"
+      }
+    },
+    {
       "name": "ProtoPrint s.r.o.",
       "logo": "photos/sponsors/protoprint.png",
       "logoWidth": 340,
