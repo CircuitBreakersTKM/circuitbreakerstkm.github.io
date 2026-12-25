@@ -11,6 +11,18 @@
       }
     },
     {
+      "name": "HENNLICH s.r.o. – odštěpný závod LIN-TECH",
+      "logo": "photos/sponsors/hennlich.svg",
+      "logoWidth": 192,
+      "logoCaption": "LIN-TECH",
+      "description": "Divize LIN-TECH společnosti HENNLICH s.r.o. pomáhá výrobcům a provozovatelům strojů rozpohybovat přesně a spolehlivě jejich zařízení. Je dodavatelem lineární techniky, přívodů energií a médií, robotických pracovišť, pneumatických prvků a ochranných krytů.",
+      "links": {
+        "Web LIN-TECH": "https://www.hennlich.cz/lin-tech/",
+        "Automatizace a robotika": "https://www.hennlich.cz/lin-tech/robotika/",
+        "Kontakt": "https://www.hennlich.cz/lin-tech/kontakty/"
+      }
+    },
+    {
       "name": "ProtoPrint s.r.o.",
       "logo": "photos/sponsors/protoprint.png",
       "logoWidth": 340,
