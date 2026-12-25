@@ -429,6 +429,9 @@ main, section, header, footer { max-width: 100%; }
 .sponsor-card { min-width: 0; display: grid; grid-template-columns: 1fr 2fr; border: 1px solid var(--line); }
 .sponsor-logo-pane { min-width: 0; min-height: 15rem; padding: 2rem; border-right: 1px solid var(--line); background: #fff; display: flex; align-items: center; justify-content: center; }
 .sponsor-logo { width: var(--logo-width, 280px); max-width: 100%; max-height: 12rem; height: auto; object-fit: contain; }
+.sponsor-logo-pane:has(.sponsor-logo-caption) { flex-direction: column; gap: 1rem; }
+.sponsor-logo-caption { color: #3c4046; font: 800 2rem/1 "Barlow Condensed", sans-serif; letter-spacing: .12em; padding-left: .12em; }
+.sponsor-logo-fallback:not([hidden]) ~ .sponsor-logo-caption { display: none; }
 .sponsor-logo-fallback { max-width: 100%; font: 800 2rem/1.1 "Barlow Condensed", Impact, sans-serif; text-align: center; overflow-wrap: anywhere; }
 .sponsor-body { min-width: 0; padding: clamp(1.5rem, 3vw, 3rem); background: var(--paper-2); }
 .sponsor-index { margin: 0 0 1rem; color: #616161; font-size: .65rem; letter-spacing: .08em; }

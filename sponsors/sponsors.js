@@ -43,6 +43,7 @@
         description: text(sponsor.description, 'Description'),
         logo: logoUrl(text(sponsor.logo, 'Logo')),
         logoWidth: width,
+        logoCaption: text(sponsor.logoCaption, 'Logo caption'),
         links: Object.entries(links).map(([label, value]) => {
           // JSON may be edited independently of HTML; never allow executable URLs.
           const url = new URL(text(value, 'Link URL', true));
@@ -75,6 +76,9 @@
       fallback.hidden = true;
       logo.src = sponsor.logo;
       logoPane.append(logo);
+      if (sponsor.logoCaption) {
+        logoPane.append(element('span', 'sponsor-logo-caption', sponsor.logoCaption));
+      }
     }
     const body = element('div', 'sponsor-body');
     const label = element('p', 'sponsor-index mono', `PARTNER / ${String(index).padStart(2, '0')}`);
