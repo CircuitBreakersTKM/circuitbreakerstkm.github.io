@@ -88,7 +88,7 @@
     body.append(label, heading);
     if (sponsor.description) body.append(element('p', 'sponsor-description', sponsor.description));
     if (sponsor.links.length) {
-      const links = element('ul', 'sponsor-links mono');
+      const links = element('ul', 'resource-list mono');
       sponsor.links.forEach(link => {
         const item = element('li');
         const anchor = element('a', '', link.label);
